@@ -1,4 +1,4 @@
-# Is CAMB2 worth using for clustering?
+#Why CAMB2?    
 
 I compared the CAMB 1.3.4 source bundled with CosmoBolognaLib, CAMB 1.6.6,
 and CAMB 2.0.5. The goal was to find out whether switching to CAMB2 changes
