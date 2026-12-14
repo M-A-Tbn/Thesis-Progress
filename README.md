@@ -2,7 +2,7 @@
 
 Weekly reports and plots are kept here for discussion.
 
-**24 November 2026** · [This week’s short report on the CAMB upgrade](camb-comparison/06_camb_upgrade_benchmark/Short%20report.md)
+**14 December 2026** · [Weekly update on the CAMB precision tests](meetings/2026-12-14.md)
 
 ## Aim of the thesis
 
@@ -28,6 +28,17 @@ will then show how their predictions differ over the parameter range both cover.
 | Train and validate a CAMB2 emulator | Training and independent validation are planned. The solver benchmark provides a timing estimate for generating the training data. |
 | Compare the two emulators | Once validation is complete, the comparison will cover cosmologies within the range of both emulators. |
 | Investigate massive neutrinos | If the baseline comparison is complete and time permits, the thesis will explore an extension following Pezzotta et al. |
+
+## 14 December · How precision affects the CAMB comparison
+
+At higher precision, the largest sampled difference between CAMB 1.3.4 and
+CAMB 2.0.5 fell to **0.0676%** on the tested density grid. The follow-up identifies
+which numerical setting accounts for most of the reduction at the cosmology
+with the largest gap. It also measures how much longer it takes to produce
+training spectra on the full grid used by CBL’s emulator. The accuracy of
+the settings on that wider grid still needs to be checked.
+
+[Meeting note](meetings/2026-12-14.md) · [Short report](camb-comparison/06_camb_upgrade_benchmark/december_followup/Short%20report.md) · [Detailed report](camb-comparison/06_camb_upgrade_benchmark/december_followup/Report.md) · [Data appendix](camb-comparison/06_camb_upgrade_benchmark/december_followup/Data%20appendix.md) · [Figure index](camb-comparison/06_camb_upgrade_benchmark/december_followup/Figure%20index.md)
 
 ## 24 November · The CAMB upgrade
 
@@ -99,7 +110,7 @@ the settings used in the study.
 
 ## Repository structure
 
-The `meetings/` folder contains the October and 11 November meeting notes.
+The `meetings/` folder contains the weekly updates, filed by date.
 The `camb-comparison/` folder groups the scientific reports, appendices and
 plots by study. The calculation code, raw solver outputs and original SVG
 figures are kept in the local research workspace for a separate project
@@ -137,6 +148,24 @@ thesis-progress/
 │       ├── Plot appendix.md
 │       ├── Report.md
 │       ├── Short report.md
+│       ├── december_followup/
+│       │   ├── Data appendix.md
+│       │   ├── Figure index.md
+│       │   ├── Report.md
+│       │   ├── Short report.md
+│       │   └── figures/
+│       │       ├── 01_native_vs_high_precision.png
+│       │       ├── 02_largest_remaining_gap.png
+│       │       ├── 03_stability_within_each_solver.png
+│       │       ├── 04_single_setting_controls.png
+│       │       ├── 05_hierarchy_residuals.png
+│       │       ├── 06_accuracy_boost_sweep.png
+│       │       ├── 07_l_accuracy_boost_sweep.png
+│       │       ├── 08_k_per_logint_sweep.png
+│       │       ├── 09_kmax_sweep.png
+│       │       ├── 10_power_response.png
+│       │       ├── 11_response_by_setting.png
+│       │       └── 12_training_cost.png
 │       └── figures/
 │           ├── 01_density_difference_maps.png
 │           ├── 02_native_runtime_maps.png
@@ -153,7 +182,8 @@ thesis-progress/
 │               ├── grid_...
 └── meetings/
     ├── 2026-10-29.md
-    └── 2026-11-11.md
+    ├── 2026-11-11.md
+    └── 2026-12-14.md
 ```
 
 ## Discussion and feedback
