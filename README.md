@@ -2,7 +2,7 @@
 
 Weekly reports and plots are kept here for discussion.
 
-**14 December 2026** · [Weekly update on the CAMB precision tests](meetings/2026-12-14.md)
+**14 December 2026** · [Short report on the CAMB precision tests](meetings/2026-12-14.md)
 
 ## Aim of the thesis
 
@@ -38,7 +38,7 @@ with the largest gap. It also measures how much longer it takes to produce
 training spectra on the full grid used by CBL’s emulator. The accuracy of
 the settings on that wider grid still needs to be checked.
 
-[Meeting note](meetings/2026-12-14.md) · [Short report](camb-comparison/06_camb_upgrade_benchmark/december_followup/Short%20report.md) · [Detailed report](camb-comparison/06_camb_upgrade_benchmark/december_followup/Report.md) · [Data appendix](camb-comparison/06_camb_upgrade_benchmark/december_followup/Data%20appendix.md) · [Figure index](camb-comparison/06_camb_upgrade_benchmark/december_followup/Figure%20index.md)
+[Short report](meetings/2026-12-14.md) · [Detailed report](camb-comparison/06_camb_upgrade_benchmark/december_followup/Report.md) · [Data appendix](camb-comparison/06_camb_upgrade_benchmark/december_followup/Data%20appendix.md) · [Figure index](camb-comparison/06_camb_upgrade_benchmark/december_followup/Figure%20index.md)
 
 ## 24 November · The CAMB upgrade
 
@@ -68,7 +68,7 @@ difference reached **1.54% relative to CAMB 1.3.4 and 1.56% relative to CAMB
 recombination model left the gap near 1.55%, so the change in calibration
 alone does not explain it. The project continues to use `AccuracyBoost = 1`.
 
-- [Short report with the main plots](camb-comparison/06_camb_upgrade_benchmark/Short%20report.md)
+- [24 November short report with the main plots](meetings/2026-11-24.md)
 - [Detailed report](camb-comparison/06_camb_upgrade_benchmark/Report.md)
 - [Data appendix](camb-comparison/06_camb_upgrade_benchmark/Data%20appendix.md)
 - [Plots for all 52 cosmologies shown in the report](camb-comparison/06_camb_upgrade_benchmark/Plot%20appendix.md)
@@ -110,7 +110,7 @@ the settings used in the study.
 
 ## Repository structure
 
-The `meetings/` folder contains the weekly updates, filed by date.
+The `meetings/` folder contains one short report per meeting, filed by date.
 The `camb-comparison/` folder groups the scientific reports, appendices and
 plots by study. The calculation code, raw solver outputs and original SVG
 figures are kept in the local research workspace for a separate project
@@ -147,12 +147,10 @@ thesis-progress/
 │       ├── Figure index.md
 │       ├── Plot appendix.md
 │       ├── Report.md
-│       ├── Short report.md
 │       ├── december_followup/
 │       │   ├── Data appendix.md
 │       │   ├── Figure index.md
 │       │   ├── Report.md
-│       │   ├── Short report.md
 │       │   └── figures/
 │       │       ├── 01_native_vs_high_precision.png
 │       │       ├── 02_largest_remaining_gap.png
@@ -183,6 +181,7 @@ thesis-progress/
 └── meetings/
     ├── 2026-10-29.md
     ├── 2026-11-11.md
+    ├── 2026-11-24.md
     └── 2026-12-14.md
 ```
 

@@ -1,6 +1,6 @@
 # Data appendix — CAMB2 upgrade benchmark
 
-[Short report](Short%20report.md) · [Detailed report](Report.md) · [Figure index](Figure%20index.md)
+[Short report](../../meetings/2026-11-24.md) · [Detailed report](Report.md) · [Figure index](Figure%20index.md)
 
 The reports focus on the usual settings and the recombination
 comparison at `AccuracyBoost = 1`. This appendix also preserves the

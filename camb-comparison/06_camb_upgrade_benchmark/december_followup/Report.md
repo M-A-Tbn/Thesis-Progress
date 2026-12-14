@@ -123,4 +123,4 @@ In a separate timing test, both tolerances were run back to back for each cosmol
 
 The sample size comes from  thesis, Section 4.2.1, *Data set creation*. The estimate assumes one spectrum after another on this machine, using the median of just three cosmologies. A cluster running many cosmologies in parallel would have a different elapsed time. The [individual measurements](Data%20appendix.md#training-spectrum-timings) cover spectrum generation only.
 
-[Short report](Short%20report.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)
+[Short report](../../../meetings/2026-12-14.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)

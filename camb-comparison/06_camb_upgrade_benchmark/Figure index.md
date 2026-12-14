@@ -1,6 +1,6 @@
 # Figure index — CAMB2 upgrade benchmark
 
-Start with the [short report](Short%20report.md) for the interpretation.
+Start with the [short report](../../meetings/2026-11-24.md) for the interpretation.
 The figures below all come from saved numerical calculations. None shows
 an emulator prediction or uncertainty from observations.
 

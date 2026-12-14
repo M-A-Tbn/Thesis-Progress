@@ -10,6 +10,7 @@
 /meetings/*
 !/meetings/2026-10-29.md
 !/meetings/2026-11-11.md
+!/meetings/2026-11-24.md
 !/meetings/2026-12-14.md
 
 /camb-comparison/*
@@ -49,7 +50,6 @@ __pycache__/
 
 # CAMB upgrade benchmark reports and presentation plots.
 /camb-comparison/06_camb_upgrade_benchmark/*
-!/camb-comparison/06_camb_upgrade_benchmark/Short report.md
 !/camb-comparison/06_camb_upgrade_benchmark/Report.md
 !/camb-comparison/06_camb_upgrade_benchmark/Data appendix.md
 !/camb-comparison/06_camb_upgrade_benchmark/Plot appendix.md
@@ -64,7 +64,6 @@ __pycache__/
 # December CAMB2 follow-up reports and PNG plots.
 !/camb-comparison/06_camb_upgrade_benchmark/december_followup/
 /camb-comparison/06_camb_upgrade_benchmark/december_followup/*
-!/camb-comparison/06_camb_upgrade_benchmark/december_followup/Short report.md
 !/camb-comparison/06_camb_upgrade_benchmark/december_followup/Report.md
 !/camb-comparison/06_camb_upgrade_benchmark/december_followup/Data appendix.md
 !/camb-comparison/06_camb_upgrade_benchmark/december_followup/Figure index.md

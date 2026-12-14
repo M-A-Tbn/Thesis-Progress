@@ -4,7 +4,7 @@ Each of the 52 cases presented in the report has its own figure.  [three control
 $\Lambda\mathrm{CDM}$ cases. All figures use the saved native-settings
 runs at `AccuracyBoost = 1` and show $z=0,\,0.5,\,1,\,2$.
 
-[Short report](Short%20report.md) · [Detailed report](Report.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)
+[Short report](../../meetings/2026-11-24.md) · [Detailed report](Report.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)
 
 ## How to read each figure
 

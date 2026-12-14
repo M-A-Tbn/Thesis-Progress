@@ -54,4 +54,4 @@ Each marker is one cosmology and the number beside each group is the median time
 
 The original [November plot appendix](../Plot%20appendix.md) remains available for full-spectrum plots at the original settings. Its comparisons retain the November percentage definition.
 
-[Short report](Short%20report.md) · [Detailed report](Report.md) · [Data appendix](Data%20appendix.md)
+[Short report](../../../meetings/2026-12-14.md) · [Detailed report](Report.md) · [Data appendix](Data%20appendix.md)

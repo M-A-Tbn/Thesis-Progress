@@ -149,7 +149,7 @@ for a different cosmology or redshift, retraining the network alone is
 unlikely to fix it. Training on linear spectra without massive neutrinos
 would not extend the emulator to nonlinear power or massive neutrinos.
 
-[Short report](Short%20report.md) · [Plot appendix](Plot%20appendix.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)
+[Short report](../../meetings/2026-11-24.md) · [Plot appendix](Plot%20appendix.md) · [Data appendix](Data%20appendix.md) · [Figure index](Figure%20index.md)
 
 AI USAGE DISCLAIMER
 AI tools helped draft and edit this report, plot and organize the figures, and prepare the data appendix and plot appendix from the saved numerical results. I reviewed and revised the report before approving it for publication on GitHub.

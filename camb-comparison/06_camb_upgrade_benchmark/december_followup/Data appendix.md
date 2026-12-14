@@ -281,4 +281,4 @@ The lower CAMB2 profile took 0.156 s at $\Omega_b=0.060$, $\Omega_{\rm cdm}=0.07
 
 The bundled 1.3.4 source was built locally with GNU Fortran 15. The 1.6.6 and 2.0.5 prebuilt macOS packages contained GNU Fortran 14.3.0 and 14.4.0 runtimes, respectively, and used different macOS SDKs. The timings apply to these builds; the effect of changes in the solver code was not isolated from build differences.
 
-[Short report](Short%20report.md) · [Detailed report](Report.md) · [Figure index](Figure%20index.md)
+[Short report](../../../meetings/2026-12-14.md) · [Detailed report](Report.md) · [Figure index](Figure%20index.md)
